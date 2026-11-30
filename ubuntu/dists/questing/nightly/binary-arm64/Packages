@@ -13,16 +13,16 @@ Description: hostd: A host for Sia
 Homepage: https://github.com/SiaFoundation/hostd
 
 Package: renterd
-Version: 20261112-65b3abfd603104c408634ee288ef737b896d60d6
+Version: 20261130-a7aa4debfb914b7c5803f623dca9d89bab611409
 Architecture: arm64
 Maintainer: The Sia Foundation <hello@sia.tech>
 Priority: optional
 Section: net
-Filename: pool/nightly/r/renterd/renterd_20261112-65b3abfd603104c408634ee288ef737b896d60d6_arm64.deb
-Size: 8045588
-SHA256: ac8b678e71e6c4de69e064efaafaec3deb0fb6920fc836c338ac055b9f89a2d3
-SHA1: 4889bd626c84b13406a85f3304359bc5bc36d2b6
-MD5sum: 3dc35726c17ed0620b2c47747fb1e270
+Filename: pool/nightly/r/renterd/renterd_20261130-a7aa4debfb914b7c5803f623dca9d89bab611409_arm64.deb
+Size: 8052000
+SHA256: dc48a08b125849d2808a87ac0db6cbe22d744a81dccfc6b5e035fe5292af458a
+SHA1: d54fe92d7c771f1be666f2f9bc15c8cfcfcc9dc9
+MD5sum: 684de09a9df621ac76294ec943c9bd54
 Description: renterd: The Next-Gen Sia Renter
 Homepage: https://github.com/SiaFoundation/renterd
 
