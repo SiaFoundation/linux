@@ -27,20 +27,20 @@ Description: renterd: The Next-Gen Sia Renter
 Homepage: https://github.com/SiaFoundation/renterd
 
 Package: sia-s3d
-Version: 20261124-579f9d1accf9c5298a7b0ec8d1945fe46a92ab70
+Version: 20261130-8a38e3cbd09d6cb65b07c71b7b33db0c1ed815eb
 Architecture: amd64
 Maintainer: The Sia Foundation <hello@sia.tech>
-Installed-Size: 27820
+Installed-Size: 27900
 Depends: adduser, ca-certificates
 Conflicts: s3d
 Homepage: https://github.com/SiaFoundation/s3d
 Priority: optional
 Section: net
-Filename: pool/nightly/s/sia-s3d/sia-s3d_20261124-579f9d1accf9c5298a7b0ec8d1945fe46a92ab70_amd64.deb
-Size: 8995876
-SHA256: abd8f3914ca5f27a481e65d59c7782db5df3bb04d969454b7a869e932078f6ee
-SHA1: 83da880862a1a0a24221220eb6deaefca04928f8
-MD5sum: 561568e7dda55d485f76445bf6ce6489
+Filename: pool/nightly/s/sia-s3d/sia-s3d_20261130-8a38e3cbd09d6cb65b07c71b7b33db0c1ed815eb_amd64.deb
+Size: 9011432
+SHA256: 8da9c020e01d288fb79dc7f6337d735a96e7141d1562f0fe5ce949914e9186ac
+SHA1: 3f9429269ab86852cf3a14bd137aab71d83e0f7e
+MD5sum: 8b4c808f99de02ee35b82a8e6b7f8e67
 Description: S3-compatible gateway for the Sia network
  s3d translates the AWS S3 API to the Sia storage network. Applications that
  speak S3 can store data on Sia without modification.
