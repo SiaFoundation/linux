@@ -1,14 +1,14 @@
 Package: hostd
-Version: 20261202-a5b2a676e7ad94aaeb7fe521f13320f437f8bcae
+Version: 20261203-ae5f0d59860bc54e865eda9606fe9433fbe48c41
 Architecture: amd64
 Maintainer: The Sia Foundation <hello@sia.tech>
 Priority: optional
 Section: net
-Filename: pool/nightly/h/hostd/hostd_20261202-a5b2a676e7ad94aaeb7fe521f13320f437f8bcae_amd64.deb
-Size: 9451548
-SHA256: 8b2225b603c33206e9e3089155ebd8982fa275a1a17e7eb5455632d231fd582e
-SHA1: 6c98fb4b5badc756691931ebd86f3f6cbd693485
-MD5sum: 74e3867bcef274ef6da61afbbdff9d8e
+Filename: pool/nightly/h/hostd/hostd_20261203-ae5f0d59860bc54e865eda9606fe9433fbe48c41_amd64.deb
+Size: 9470132
+SHA256: be6b95d0aebed43dfdfa458526c067f0ec2c5cf9e4f7c186a7ccc404ec3bc9a9
+SHA1: b723ebdda1d95fc4362cf7c9e670072ee3bbfc61
+MD5sum: d0d2fdcddb3506504e8024ad843572ee
 Description: hostd: A host for Sia
 Homepage: https://github.com/SiaFoundation/hostd
 
