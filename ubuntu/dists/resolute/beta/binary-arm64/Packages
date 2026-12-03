@@ -1,14 +1,14 @@
 Package: hostd
-Version: 2.12.3-beta.0
+Version: 2.13.0-beta.0
 Architecture: arm64
 Maintainer: The Sia Foundation <hello@sia.tech>
 Priority: optional
 Section: net
-Filename: pool/beta/h/hostd/hostd_2.12.3-beta.0_arm64.deb
-Size: 8686962
-SHA256: 0068b9718e8143f7c49129fcd36fbabacf0ba0dcdf64f2a1519d847b68359269
-SHA1: d150aabff19a292737ff1611d43bf1de76e13b1c
-MD5sum: e3d2a2f8297465673422a436ea7b7386
+Filename: pool/beta/h/hostd/hostd_2.13.0-beta.0_arm64.deb
+Size: 8695800
+SHA256: 29e23dd5a9e15e76947b4550ecf45d5e1f7b0cf1d10648328d4aa0417625b9a4
+SHA1: f8aac8e1135686a452135c690683b7c142dcebdd
+MD5sum: 68b1d2727ae4f0bf4f74ea66be7d0670
 Description: hostd: A host for Sia
 Homepage: https://github.com/SiaFoundation/hostd
 

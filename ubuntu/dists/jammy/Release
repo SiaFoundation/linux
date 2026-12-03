@@ -1,5 +1,5 @@
 Codename: jammy
-Date: Thu, 03 Dec 2026 09:45:28 UTC
+Date: Thu, 03 Dec 2026 12:31:24 UTC
 Architectures: amd64 arm64
 Components: main beta nightly
 Description: The official home of Sia's Ubuntu packages
@@ -10,11 +10,11 @@ MD5Sum:
  30aeaa7ec2a360c949373c2f1f6b77e9 2024 main/binary-arm64/Packages
  29bd37adb92c9bb81f56164d93e4642e 912 main/binary-arm64/Packages.gz
  74b5991fc44254bb2205c3b34fc55720 92 main/binary-arm64/Release
- 8d20851a2d137f77e5f60c51795e1241 2069 beta/binary-amd64/Packages
- 0cb64430572506473860ce7356b82192 913 beta/binary-amd64/Packages.gz
+ e743313e8ab5b821cccae84f14aa18e3 2069 beta/binary-amd64/Packages
+ 2a993f81be50a8fddf3fe641611f9b1a 911 beta/binary-amd64/Packages.gz
  847d6b4e3da77cf87e48726cb316eef0 92 beta/binary-amd64/Release
- eb51a8454dc5ed3469bff5e37c852cd6 2068 beta/binary-arm64/Packages
- 13971eea86e4e6ac9b966f5c53f05081 910 beta/binary-arm64/Packages.gz
+ 9533bc586474f3310adb11e33d5d46a6 2068 beta/binary-arm64/Packages
+ ff2c2364296c182502a9d9949977dd69 909 beta/binary-arm64/Packages.gz
  81646ba6009fef879454d686034f50b2 92 beta/binary-arm64/Release
  ad28959f08960ffbfb3bf1453ca90871 2385 nightly/binary-amd64/Packages
  463f4e0592b53dd5cdcb29bab5fa4dd7 1010 nightly/binary-amd64/Packages.gz
@@ -29,11 +29,11 @@ SHA1:
  da9a7be1e2f1dba1614a788a981480c9cdc971fd 2024 main/binary-arm64/Packages
  c921a0663fe91f1aa07161678d55a4ab5cab311f 912 main/binary-arm64/Packages.gz
  adc402110b9ce97d382091f941a4a21d10387b7e 92 main/binary-arm64/Release
- 975fc5cee4ee299ccb88727338492506f24c98da 2069 beta/binary-amd64/Packages
- 535fe80cd5e3359bbaf991b0164a7afade32036a 913 beta/binary-amd64/Packages.gz
+ 392b01f502230145338f84f1f0eebcdcd1b82181 2069 beta/binary-amd64/Packages
+ 0aaac065e9ac73109ea4acfa9b123ae2ba851e99 911 beta/binary-amd64/Packages.gz
  71f1a3738e1bc649c4bd27642a24ab5a2d889e5d 92 beta/binary-amd64/Release
- 36804b359a1c11f0205a4399ee457dd377291622 2068 beta/binary-arm64/Packages
- 55d881b1d8fbee98820465e42e794dc4d97e2eba 910 beta/binary-arm64/Packages.gz
+ 1440ec879e679e65a66998f5e5e6fb2772094bc1 2068 beta/binary-arm64/Packages
+ ccb805b4ac8e9518af7d2a8b789588b8b152d3fc 909 beta/binary-arm64/Packages.gz
  6636172acb71f54841b5fa7239d4adcf0af705d4 92 beta/binary-arm64/Release
  a713a7afe3b75b0ceeb5b69edd37e2ff081741ad 2385 nightly/binary-amd64/Packages
  c594bc996254eb25ba5680562d2f0d55459d2d74 1010 nightly/binary-amd64/Packages.gz
@@ -48,11 +48,11 @@ SHA256:
  429eb0da9d4c00a5fb309bb4675908851d4b5a2b601776530448c74ef13af2c1 2024 main/binary-arm64/Packages
  86e6a6c7005af129665cdb8ec3b40ba7f3acbac09d6e95e1add19791ab6ea53b 912 main/binary-arm64/Packages.gz
  b23cf7a29f7a4c7bd5a399745a7e1557bab0715873bf690e6396c8d1076a006e 92 main/binary-arm64/Release
- 18d2377bf7df77a88a33acdf22478a6e7a21b5912e623627fe3787b74e321da6 2069 beta/binary-amd64/Packages
- 98e70594975997f92cf98cc82dcce0935e03e9248c463808ab0376f335857dac 913 beta/binary-amd64/Packages.gz
+ 58b60dc16179c7705537f0f0f672ebb63f8fe73a928ffe30dd31ca0ca803b032 2069 beta/binary-amd64/Packages
+ 4fdff8ef3767bb1b0f772da165cc4177635b4ca11f4062cc382c7631bd937106 911 beta/binary-amd64/Packages.gz
  ce44f7f18aac778e95128be0ed1f30e389296fc0e40f49c6d96cf5712710a86f 92 beta/binary-amd64/Release
- c3e62a572ac648fb959a48f0abe3389d39d78ee7a5c7b9a20c3b4f2b1bf037c0 2068 beta/binary-arm64/Packages
- 6a5eef7d6c207d0c71bf3e10a22131b194de9a1652d90b5d85c567b8addc8ae0 910 beta/binary-arm64/Packages.gz
+ 5dc5c78d2fb55dee61239f38a8ae34ec7ea22782c3a9ac694ac5f36f0a77ddeb 2068 beta/binary-arm64/Packages
+ c2f2e6702c36cd2ffb8960fbb4aac470a58920b0f715ec6d88f24ea3c0fb1723 909 beta/binary-arm64/Packages.gz
  fddb2539c163122e6f529ae5f28d040791255c2a9bd06aa7d4ea8915092485f9 92 beta/binary-arm64/Release
  d19f66fd44714b77fe01abc94b366b848a3ca581d41b89f80803c6838c62d8f0 2385 nightly/binary-amd64/Packages
  cec621b5a532bf52a8e2a0c3aac2caafd282f86365170fee99d4f3516c41cefc 1010 nightly/binary-amd64/Packages.gz
