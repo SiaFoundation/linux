@@ -148,13 +148,32 @@ jobs:
 
             echo "[Install]" >> ${BUILD_NAME}/etc/systemd/system/${{ env.PROJECT }}.service
             echo "WantedBy=multi-user.target" >> ${BUILD_NAME}/etc/systemd/system/${{ env.PROJECT }}.service
-            echo "Alias=${{ env.PROJECT }}.service" >> ${BUILD_NAME}/etc/systemd/system/${{ env.PROJECT }}.service
 
-            # Create the prerem script
-            echo "#!/bin/sh" > ${BUILD_NAME}/DEBIAN/prerm
-            echo "systemctl stop ${{ env.PROJECT }}.service" >> ${BUILD_NAME}/DEBIAN/prerm
-            echo "systemctl disable ${{ env.PROJECT }}.service" >> ${BUILD_NAME}/DEBIAN/prerm
+            # Create the prerm script
+            echo '#!/bin/sh' > ${BUILD_NAME}/DEBIAN/prerm
+            echo 'if [ "$1" = remove ] && [ -d /run/systemd/system ]; then' >> ${BUILD_NAME}/DEBIAN/prerm
+            echo '    deb-systemd-invoke stop ${{ env.PROJECT }}.service || true' >> ${BUILD_NAME}/DEBIAN/prerm
+            echo '    systemctl disable ${{ env.PROJECT }}.service || true' >> ${BUILD_NAME}/DEBIAN/prerm
+            echo 'fi' >> ${BUILD_NAME}/DEBIAN/prerm
             chmod +x ${BUILD_NAME}/DEBIAN/prerm
+
+            # Create the preinst script
+            # packages built before the prerm checked its argument stop and disable the service on upgrade
+            echo '#!/bin/sh' > ${BUILD_NAME}/DEBIAN/preinst
+            echo 'if [ "$1" = upgrade ] && command -v systemctl > /dev/null && [ -f /var/lib/dpkg/info/${{ env.PROJECT }}.prerm ] && ! grep -q remove /var/lib/dpkg/info/${{ env.PROJECT }}.prerm; then' >> ${BUILD_NAME}/DEBIAN/preinst
+            echo '    echo "${{ env.PROJECT }}: the previous package version stopped and disabled the service, run systemctl enable --now ${{ env.PROJECT }} if it should be running" || true' >> ${BUILD_NAME}/DEBIAN/preinst
+            echo 'fi' >> ${BUILD_NAME}/DEBIAN/preinst
+            chmod +x ${BUILD_NAME}/DEBIAN/preinst
+
+            # Create the postinst script
+            echo '#!/bin/sh' > ${BUILD_NAME}/DEBIAN/postinst
+            echo 'if [ "$1" = configure ] && [ -d /run/systemd/system ]; then' >> ${BUILD_NAME}/DEBIAN/postinst
+            echo '    systemctl daemon-reload || true' >> ${BUILD_NAME}/DEBIAN/postinst
+            echo '    if [ -n "$2" ]; then' >> ${BUILD_NAME}/DEBIAN/postinst
+            echo '        deb-systemd-invoke try-restart ${{ env.PROJECT }}.service || true' >> ${BUILD_NAME}/DEBIAN/postinst
+            echo '    fi' >> ${BUILD_NAME}/DEBIAN/postinst
+            echo 'fi' >> ${BUILD_NAME}/DEBIAN/postinst
+            chmod +x ${BUILD_NAME}/DEBIAN/postinst
 
             # Build the .deb file
             echo "Building ${BUILD_NAME}.deb"
