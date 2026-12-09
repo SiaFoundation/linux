@@ -161,7 +161,7 @@ jobs:
             # packages built before the prerm checked its argument stop and disable the service on upgrade
             echo '#!/bin/sh' > ${BUILD_NAME}/DEBIAN/preinst
             echo 'if [ "$1" = upgrade ] && command -v systemctl > /dev/null && [ -f /var/lib/dpkg/info/${{ env.PROJECT }}.prerm ] && ! grep -q remove /var/lib/dpkg/info/${{ env.PROJECT }}.prerm; then' >> ${BUILD_NAME}/DEBIAN/preinst
-            echo '    echo "${{ env.PROJECT }}: the previous package version stopped and disabled the service, run systemctl enable --now ${{ env.PROJECT }} if it should be running" || true' >> ${BUILD_NAME}/DEBIAN/preinst
+            echo '    echo "${{ env.PROJECT }}: earlier packages stop and disable the service on upgrade, run systemctl enable ${{ env.PROJECT }} to start it at boot and systemctl start ${{ env.PROJECT }} to start it now, if it ran before this upgrade" || true' >> ${BUILD_NAME}/DEBIAN/preinst
             echo 'fi' >> ${BUILD_NAME}/DEBIAN/preinst
             chmod +x ${BUILD_NAME}/DEBIAN/preinst
 
