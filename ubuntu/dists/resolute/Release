@@ -1,5 +1,5 @@
 Codename: resolute
-Date: Thu, 10 Dec 2026 08:25:04 UTC
+Date: Thu, 10 Dec 2026 09:44:34 UTC
 Architectures: amd64 arm64
 Components: main beta nightly
 Description: The official home of Sia's Ubuntu packages
@@ -16,11 +16,11 @@ MD5Sum:
  ecd568471a6789d00689e845dab53a2a 1136 beta/binary-arm64/Packages
  244589a1a80f24ccad76481a7899b492 626 beta/binary-arm64/Packages.gz
  81646ba6009fef879454d686034f50b2 92 beta/binary-arm64/Release
- 29d0b4ef99c9e37d49117c6d9fe96ae2 2385 nightly/binary-amd64/Packages
- d3076ab540b24a9739b7880624301bab 1009 nightly/binary-amd64/Packages.gz
+ 0298e1102dcde58f33f14e35ea8a60d7 2385 nightly/binary-amd64/Packages
+ 4dd072a74d5f72e06099e0ccbcb92dd3 1010 nightly/binary-amd64/Packages.gz
  eeeb2e1644111f70d7656b283494ea54 95 nightly/binary-amd64/Release
- 8e6966b3ae027f7beb14107297da8ba1 2384 nightly/binary-arm64/Packages
- fbe6962f867a8ecd6172b3371259f759 1009 nightly/binary-arm64/Packages.gz
+ d3f49480971d64987c3c5b7851ecd9c3 2384 nightly/binary-arm64/Packages
+ 3b877a954b93978851be640460ba2536 1010 nightly/binary-arm64/Packages.gz
  29f2fff0b10ef865feb44a1433c05eee 95 nightly/binary-arm64/Release
 SHA1:
  e4945858e037a379923ff154bc07cf70d66330a1 2025 main/binary-amd64/Packages
@@ -35,11 +35,11 @@ SHA1:
  cc8123e4948eaf2574a55d33d2bcddf77171d9ea 1136 beta/binary-arm64/Packages
  6f6706cf6edab7dcdb1b46d1d0553b4579b861cd 626 beta/binary-arm64/Packages.gz
  6636172acb71f54841b5fa7239d4adcf0af705d4 92 beta/binary-arm64/Release
- 577286dba01ea9255bf56baa90bf17606e930696 2385 nightly/binary-amd64/Packages
- 50755108a514bca35054443226e733f6e9d705e0 1009 nightly/binary-amd64/Packages.gz
+ 036975746fc14792371439b5657a727e4dcb6f23 2385 nightly/binary-amd64/Packages
+ 5988e9005c4f64386fef67518ae9319610772e36 1010 nightly/binary-amd64/Packages.gz
  c2fe109e388e8708802154c87d48c953457deb19 95 nightly/binary-amd64/Release
- a0e3308654a575e2868bff668cf00e8e3f826bef 2384 nightly/binary-arm64/Packages
- ff956a1f20b4e8a0c7a9e62b32c7b804a2a5405f 1009 nightly/binary-arm64/Packages.gz
+ e1ecc44c9e709e45fb129fa477fb5b513856114b 2384 nightly/binary-arm64/Packages
+ b045886c9ac63103638a5d1d60fa341ced259db2 1010 nightly/binary-arm64/Packages.gz
  283f683195fd2338e90624882239c95f1d158329 95 nightly/binary-arm64/Release
 SHA256:
  705cdfabc60372fe8a2c4616d5b85a2119ed1ad1708b1c1d32120b5eb225b6e8 2025 main/binary-amd64/Packages
@@ -54,9 +54,9 @@ SHA256:
  dfe2906595a0f09bd05eb7bba0f74885320013bdcd98c6d80d24273ae7cc1a16 1136 beta/binary-arm64/Packages
  eb95ddcbfdc83776bce02c7db8608b62b6881769c06c9d1731753073036eed74 626 beta/binary-arm64/Packages.gz
  fddb2539c163122e6f529ae5f28d040791255c2a9bd06aa7d4ea8915092485f9 92 beta/binary-arm64/Release
- 11df6a1c19652a4cfd72dfbf4e38f13b8af8c5ecbc39873a642d0a6d535c051d 2385 nightly/binary-amd64/Packages
- 86616bbee4c64baa6a09b707ef5c82b9e2822ee23ff0f47910287fa60bb2fef9 1009 nightly/binary-amd64/Packages.gz
+ d2a6603342f5a5073229938327265c0469eb77dae5f06320b89ebd1fa2e95a1a 2385 nightly/binary-amd64/Packages
+ f2c0f66342380c46545498878346acee8a47b8d571e089a12dda982b4cfe4f35 1010 nightly/binary-amd64/Packages.gz
  6146ebecccf01125f41db70dcb6f021f49e98aa6c0e050e811e2a442063119a5 95 nightly/binary-amd64/Release
- 4fed2f8c8389ab57774949cd50da12bb9be4eb1537b42fc7144e2cfbedfd96f0 2384 nightly/binary-arm64/Packages
- 8f75e95b9815f2ed95970470f08540cf3ccae7fe481dae67df4ca250aff3b93c 1009 nightly/binary-arm64/Packages.gz
+ 267c7d940e4dd13c4571955bc7f083595333d6c1ca0da4b9a78b15ad28c50577 2384 nightly/binary-arm64/Packages
+ 5069ff782e6e6a9147ed0af14ba618838943e0cfbaa1ffa742ef8f67a93c8216 1010 nightly/binary-arm64/Packages.gz
  a42081d557776ba055ca7a9ace538bcc46bd5fb7395dcab331bdfbd1f56f34b5 95 nightly/binary-arm64/Release
