@@ -27,7 +27,7 @@ Description: renterd: The Next-Gen Sia Renter
 Homepage: https://github.com/SiaFoundation/renterd
 
 Package: sia-s3d
-Version: 20261210-e04bcce18737e9be4b879d683c1715c644338ec0
+Version: 20261215-ad28ca42df942a701f541f650e263150ccc197dd
 Architecture: arm64
 Maintainer: The Sia Foundation <hello@sia.tech>
 Installed-Size: 22212
@@ -36,11 +36,11 @@ Conflicts: s3d
 Homepage: https://github.com/SiaFoundation/s3d
 Priority: optional
 Section: net
-Filename: pool/nightly/s/sia-s3d/sia-s3d_20261210-e04bcce18737e9be4b879d683c1715c644338ec0_arm64.deb
-Size: 7148688
-SHA256: 3484c18b8ece66f1d6d9595a8e494782051cd796bc6352922e665a8a5e38ff5c
-SHA1: e40080072389f26a196164accfe9cbafdb94f8f7
-MD5sum: 92013ed7bb60e2ba6ce1cd657a604a16
+Filename: pool/nightly/s/sia-s3d/sia-s3d_20261215-ad28ca42df942a701f541f650e263150ccc197dd_arm64.deb
+Size: 7149652
+SHA256: 6a518b83b4af4aba130de1cf05f6600e21e15d1c86967371b94511d10ba5728c
+SHA1: cd3e3ec2fbb84da5687e77b52b802fa63b5463a7
+MD5sum: bf19f88bb1e588c6a70adc9c418a5b02
 Description: S3-compatible gateway for the Sia network
  s3d translates the AWS S3 API to the Sia storage network. Applications that
  speak S3 can store data on Sia without modification.
