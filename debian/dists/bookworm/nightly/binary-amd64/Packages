@@ -46,16 +46,16 @@ Description: S3-compatible gateway for the Sia network
  speak S3 can store data on Sia without modification.
 
 Package: walletd
-Version: 20261211-e2427daf17d33d6967bcd4c672005a48805b5839
+Version: 20261216-91c89e83bd061378cdedfa47484bc40c6815edc7
 Architecture: amd64
 Maintainer: The Sia Foundation <hello@sia.tech>
 Priority: optional
 Section: net
-Filename: pool/nightly/w/walletd/walletd_20261211-e2427daf17d33d6967bcd4c672005a48805b5839_amd64.deb
-Size: 14434784
-SHA256: f9eaa604756f5700db5606fd64a16672294b69b32f97b7793765533cc7cc8bc9
-SHA1: 7ac9220c79f224048a2349f7dc30412606aa7283
-MD5sum: 38798ceae3986cd8466ed56f45ed72c2
+Filename: pool/nightly/w/walletd/walletd_20261216-91c89e83bd061378cdedfa47484bc40c6815edc7_amd64.deb
+Size: 9925260
+SHA256: 78224956b29e6377da02345db43a36ae4884c492488dedf806d0bf30d5e76c91
+SHA1: 326acf9e4de216b13b92697808035e585a470229
+MD5sum: bf4906aa6b8972da116656a4be6e0054
 Description: walletd: The new Sia wallet
 Homepage: https://github.com/SiaFoundation/walletd
 
