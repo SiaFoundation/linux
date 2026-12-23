@@ -1,5 +1,5 @@
 Codename: bookworm
-Date: Tue, 22 Dec 2026 14:37:43 UTC
+Date: Wed, 23 Dec 2026 14:02:49 UTC
 Architectures: amd64 arm64
 Components: main beta nightly
 Description: The official home of Sia's Debian packages
@@ -16,11 +16,11 @@ MD5Sum:
  169ac2961a39a0bb8f359a09fa917521 2068 beta/binary-arm64/Packages
  9fcee976449d5fd3d95e0c1a724fcd4f 907 beta/binary-arm64/Packages.gz
  b74710c09847bb67c533efc07701d3e4 92 beta/binary-arm64/Release
- d93f19a8a52a88fc1e03e63771d2d976 2383 nightly/binary-amd64/Packages
- e1dd3a0672784f910cd479f983b8e3f5 1009 nightly/binary-amd64/Packages.gz
+ efee5cbb074c842daa8044f37ae44504 2383 nightly/binary-amd64/Packages
+ 06d3da09caab7d58a447de2639084c47 1010 nightly/binary-amd64/Packages.gz
  786f474f222c50f027f8832817eb2df3 95 nightly/binary-amd64/Release
- ae8c0d4bc631db02079e373b6ee2c7fa 2383 nightly/binary-arm64/Packages
- 215ac6cc145f8b7111d2116643ecf31a 1008 nightly/binary-arm64/Packages.gz
+ 24b38d823dd3374dc04a8ed679306137 2383 nightly/binary-arm64/Packages
+ 065888f0f760435cbb5a43701cd54481 1011 nightly/binary-arm64/Packages.gz
  c1a544cff382d6114a65cc3a6a5ecb0c 95 nightly/binary-arm64/Release
 SHA1:
  5e68364ff41b0e252ac144cc0e38945e8183f10f 2023 main/binary-amd64/Packages
@@ -35,11 +35,11 @@ SHA1:
  b33736a73a233402a693761dd6a3232d430f9b3f 2068 beta/binary-arm64/Packages
  4c102557d1d3b119b7d5c7fac414775eee097a92 907 beta/binary-arm64/Packages.gz
  9634e1973be02af3f8ac216cc774a6b861f20e1c 92 beta/binary-arm64/Release
- 813adfee9a542cb45225b7cf06e7b6015fc3bcf7 2383 nightly/binary-amd64/Packages
- 9df5574003b5fcbac9546c97fc5b11b191c8258a 1009 nightly/binary-amd64/Packages.gz
+ bd5ee8cd94e0cca40d662d6a2ddd7722b09c9461 2383 nightly/binary-amd64/Packages
+ 0ddc586ac37c99a2bc60ab7c498a926b7cc40db5 1010 nightly/binary-amd64/Packages.gz
  f107c6dfc42ab75a28f3d5bbbe444e323383e338 95 nightly/binary-amd64/Release
- 09e58b0a4c452333f5b20c7cb61ccbd8e43c7293 2383 nightly/binary-arm64/Packages
- 4212b690599dd09072b5ade2dbaeaadd0c750a12 1008 nightly/binary-arm64/Packages.gz
+ 0bfefd63c023eb35d2f45b9761a77b401dd06f8b 2383 nightly/binary-arm64/Packages
+ a1e59674582aa630fc30c574954407f3ec00b425 1011 nightly/binary-arm64/Packages.gz
  a786b13f1c5774ee8b6a4bc15a648768ad7bc43a 95 nightly/binary-arm64/Release
 SHA256:
  4c27b3dc6819454ada7f20daca68a59f76bf3f8d352ef17728d463ae567c4097 2023 main/binary-amd64/Packages
@@ -54,9 +54,9 @@ SHA256:
  23392d3eec528e6eaed1724f64dccd7a0eaf3ad12cd93f66138281586a5dbd1a 2068 beta/binary-arm64/Packages
  21ca956d5a264806aa1f659afcd0cfcc332d850006a7d03b62b10f9fa30f9d9a 907 beta/binary-arm64/Packages.gz
  49d1129cb42e312caee1336047aa5203ecdffa852eec940fde43a561436f1865 92 beta/binary-arm64/Release
- 35dc2208c75f04b006ed54ec12e5419e10250b3e300e485cbda795ead70bbb6e 2383 nightly/binary-amd64/Packages
- 3d6ca10d4d3d0f73edde5564b3fd85bf30314bebd8c1ef11d01e3f0690182d47 1009 nightly/binary-amd64/Packages.gz
+ a7f147b24f7b6d8b1381d07ccdf28d5b1238129fa79999789f921adf735f7294 2383 nightly/binary-amd64/Packages
+ bed000721d84fc3056120f21c0e8bc9d6e6c819575799a109dfb4bc4daa67669 1010 nightly/binary-amd64/Packages.gz
  b109280b82c7b6845e78766aa05ac5c3a6b22dd91ce5afa8c0465a79d4d992bb 95 nightly/binary-amd64/Release
- 3eeedd2a9437c1da71f24d717f948e6903e256c2ef1aec411a69cb7915954a16 2383 nightly/binary-arm64/Packages
- 660145e833787747a74ae924dc3c1f1f0d35a6bf3f3ad0f7d0c343113fac7e6c 1008 nightly/binary-arm64/Packages.gz
+ a7ce5489f5ce152c1675887eb8b19f87ca3ff23f65da689c0ab41144b4226200 2383 nightly/binary-arm64/Packages
+ 32ff22656f259f3bf0d898f37a21c73302f0cfca9900838a8772c3093aa61101 1011 nightly/binary-arm64/Packages.gz
  daf8fc0e49f5dcdac641022d4f20413426b7d9dc05a20581e69e666f14bbced4 95 nightly/binary-arm64/Release

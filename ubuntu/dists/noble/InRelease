@@ -2,7 +2,7 @@
 Hash: SHA512
 
 Codename: noble
-Date: Tue, 22 Dec 2026 14:37:44 UTC
+Date: Wed, 23 Dec 2026 14:02:50 UTC
 Architectures: amd64 arm64
 Components: main beta nightly
 Description: The official home of Sia's Ubuntu packages
@@ -19,11 +19,11 @@ MD5Sum:
  c0753d22627210a811c0e2681a706874 2068 beta/binary-arm64/Packages
  ce074c9a6c7ce63ac621af8b43e84052 912 beta/binary-arm64/Packages.gz
  81646ba6009fef879454d686034f50b2 92 beta/binary-arm64/Release
- 655571981b685b92a339d65bf22e16ce 2385 nightly/binary-amd64/Packages
- 0c5cd0e994ab6f311fff5b372a6bebcc 1004 nightly/binary-amd64/Packages.gz
+ ae82da094136d276049eb985a72a30d6 2385 nightly/binary-amd64/Packages
+ ddb92b43eccd370af38ad8149cfeb520 1009 nightly/binary-amd64/Packages.gz
  eeeb2e1644111f70d7656b283494ea54 95 nightly/binary-amd64/Release
- 6b5c2dc365d982e8dd7817be8d267bdb 2383 nightly/binary-arm64/Packages
- 8b9430fd216f63a0a3e5996ab92e6061 1012 nightly/binary-arm64/Packages.gz
+ 2e3ec054a5aaa85b483784be14b87e58 2383 nightly/binary-arm64/Packages
+ fb5b5775d8002fffaf7fadf1ce221388 1013 nightly/binary-arm64/Packages.gz
  29f2fff0b10ef865feb44a1433c05eee 95 nightly/binary-arm64/Release
 SHA1:
  99c7ec43beee60b08936a94064ab9d7a0669920d 2025 main/binary-amd64/Packages
@@ -38,11 +38,11 @@ SHA1:
  634381d972aeabfac69dee9025833648141be535 2068 beta/binary-arm64/Packages
  748263633c00227514256a941f34e512c9d16503 912 beta/binary-arm64/Packages.gz
  6636172acb71f54841b5fa7239d4adcf0af705d4 92 beta/binary-arm64/Release
- 7f0f17531656759659fae5cd6361924e46e26b75 2385 nightly/binary-amd64/Packages
- a33dab2ed5e760113b57c91d8be37f3943ba8c89 1004 nightly/binary-amd64/Packages.gz
+ a7a0bce60aba86a71eb853b64f848cc6dd9d15e8 2385 nightly/binary-amd64/Packages
+ 38ace59b5364d47ab360d9ca0006b10d6d83670f 1009 nightly/binary-amd64/Packages.gz
  c2fe109e388e8708802154c87d48c953457deb19 95 nightly/binary-amd64/Release
- c78e8be2ad0396e2dba876ca8456f48c1b4a1074 2383 nightly/binary-arm64/Packages
- dfeac19f783105626bee376beaf02215d3def34c 1012 nightly/binary-arm64/Packages.gz
+ 84289f97711a48229b2ebf4aac9f29e1fa97824a 2383 nightly/binary-arm64/Packages
+ 11552fce128430daa8c90998806eee8b0a1c198d 1013 nightly/binary-arm64/Packages.gz
  283f683195fd2338e90624882239c95f1d158329 95 nightly/binary-arm64/Release
 SHA256:
  1de5675fbdfc718a773669dcceda3a9f8e1053284c31ff3797d1fad962a8a58a 2025 main/binary-amd64/Packages
@@ -57,25 +57,25 @@ SHA256:
  035c34692427c2097b72b39fdfa1af98ac16854a47a85d58334e19f96d844b7b 2068 beta/binary-arm64/Packages
  3de3bd15a03fd353f2466e8a5830ea231f606546384b34bfc4d8a3ddcc632f91 912 beta/binary-arm64/Packages.gz
  fddb2539c163122e6f529ae5f28d040791255c2a9bd06aa7d4ea8915092485f9 92 beta/binary-arm64/Release
- 042a17a7c758e98a1b15509211bbd9fb6152a2faba4ca4591641a81514c69b8d 2385 nightly/binary-amd64/Packages
- 7deba5a43ba47b541d01976f07daa9b78275be5c07e2a95d2ced046b85f1b987 1004 nightly/binary-amd64/Packages.gz
+ bd82710e3e8e3962634009a5ba3d64cc3fbf5d5d411c716ee6843d916f9dd243 2385 nightly/binary-amd64/Packages
+ 0808f30fc4d197260fb387da45d472e266ef31497d1f9c81e3d234ac11c047e2 1009 nightly/binary-amd64/Packages.gz
  6146ebecccf01125f41db70dcb6f021f49e98aa6c0e050e811e2a442063119a5 95 nightly/binary-amd64/Release
- 45d9fd5bea307a7d6bcc24e32f0d934276dfe09316e0d06c9b11eb7997f672d9 2383 nightly/binary-arm64/Packages
- ac40fb1c0a99c6692edfba420aa571290f196c4c6ecd80319fb3ccae6ffb33d8 1012 nightly/binary-arm64/Packages.gz
+ 404e4f759f3cc56809d23f360d404379b512526554ba429cfeeda815a126a032 2383 nightly/binary-arm64/Packages
+ 8d455caf4e6622b22d601d8c2728c43679e56d3184fb4ce341479cdd01812393 1013 nightly/binary-arm64/Packages.gz
  a42081d557776ba055ca7a9ace538bcc46bd5fb7395dcab331bdfbd1f56f34b5 95 nightly/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEElG2AFXUOzHJK/ehukmYLCQNkyi8FAmsqizgACgkQkmYLCQNk
-yi8FoA//dqt0LpxBgRE03w2IL7ixR2ceYLqh1+iCSQjQCOEUkZvtr2djjs3aIwcR
-DKQWdVgp4Jyo5JfhbPSXiEfz1xuRXgpDMciYOX65+EbhXgi8KJNaQ9YDr5dNEsVu
-wQPLgXD4nm0UFyee6WjSrZZtfLFm7/vvcUtiWjazsOysiQQTEwmf2SsZ6zlktW6b
-ir0VJhRane9FDtyZi3xVELXA/wIJ4Z9gpiSQ4vXVOPfmfQWWR+cq4wtGTviOqSNc
-iY5q1akfCcTrjTP04qsEfNkFS8EPbOJSnqVfIY3M0CkRAub6PW5WV8Tlr28xvYlQ
-s915cBYDGdQatSy1N0qZJINbWDpZLYChwXY2mM/R40EXp/qBYcy0kYonkYf8HElc
-O/900x04Usj6TfOW2OSK14OBozlP8GXVbK1GMTDmt6DiTYu7YES73w4SPNxM697f
-xUlDs6m8ABh/GRdD5/3AlxkLQIO6rqv4WijAjgKtmPlu/Tdg/0S+11xUZA6N4cNl
-fbxojIsNsQpv4bu01cDl6hPfuEQdCU7cE3MDWsCw8I6sEwz8q6hs3BTbrPT8nV7l
-W6BKu8+C+NFwfC8ZyCHTHWw/fl4NXVGdvZFxVhYGNnENjtcjY2F/BjQP8ocv8WMX
-+W/0RmDsbi1fbQX7eO0PTmQkxF26SXrPv+vFEd6X9RuYzoKF8vQ=
-=oJIc
+iQIzBAEBCgAdFiEElG2AFXUOzHJK/ehukmYLCQNkyi8FAmsr1IoACgkQkmYLCQNk
+yi/SLBAAt5LzAIgdS9HLhOodfzK0hiPlBO+eiymQ5RmMaf5x+bGZ7Q3q9/WEYqfk
+PkeNtsBgsUuoqIYw9e2FWKqf4vrHwMPVk9tkZtffAD9i0wQRWCYhnVoFDrHA/4UU
+mFRIK4J75j53lNaiUYvfoGwNLvULfyE2lwcAZjRhSUYbvkNX4TicWAjk83bIm7pa
+Fz6pUOvT40VyXfERhmS56XwcGJ0khWhzKrRuGeLtb4I8GmG6FoeNzXswzU1G5Fh2
+m+hfKDBWbqujvVcBHJ8fbr947TvrsjisOMQ6Nlq1xccW61fRPUp6ERkm3jTIrOF0
+99qovSZmtOAWvuPZ4uoOEgLhB2Ky9CJe9EHUaKak/J0QdMyesIDc3Nx27FPzYrzj
+zbU21yytow+YjivpoqkBCeWYKsTMiulrUmvtvjZvyM1/nRVq0246w6wrO81wJXb0
+E5Pr9VVxhqmSTEXrfyNJsdZNuHHEc53vp7BNiMXwDe0h5ZQX1TOIa+7zGgnbQC3e
+AIUIeZQ3wOrpgE5irQeB7t4t2OcYVusDseGOYMnPPUydjZ572iIuaDC/hZLwvai6
+KpIspCIGUBrsacFYvwuMLTOlg+Qh5J+8iZH9HpbrzwrltFoNoRdsTGbUMiK1s6Xj
+jqaY5IXVP6M+QZN7CQrZrS5aXdnr5Imkdg59TDC0dmBJp9E9kR8=
+=dSKH
 -----END PGP SIGNATURE-----
